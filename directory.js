@@ -1,11 +1,21 @@
 const $ = id => document.getElementById(id);
-const fields = ['query','city','stars','availability','sort'];
-const state = {area:'', query:'', city:'', stars:'', availability:'', sort:'stars'};
+const fields = ['query','city','stars','availability','sort','date','time'];
+const state = {area:'', query:'', city:'', stars:'', availability:'', sort:'stars', date:'', time:''};
 const regions = [...document.querySelectorAll('[data-area]')];
 const norm = value => String(value).normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
 const collator = new Intl.Collator('en', {sensitivity:'base'});
 const fmtDate = new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
 const day = s => fmtDate.format(new Date(s+'T12:00:00Z'));
+const weekdayDate = new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'});
+const sampleDate = s => weekdayDate.format(new Date(s+'T12:00:00Z'));
+const minutes = s => {const [h,m]=s.split(':').map(Number);return h*60+m;};
+const clock = s => {const [h,m]=s.split(':');return (+h%12||12)+':'+m+(+h>=12?' p.m.':' a.m.');};
+const matchTimes = (row,dates,target) => dates.flatMap(date=>
+  (row.recorded_start_times?.[date]||[]).filter(t=>Math.abs(minutes(t)-minutes(target))<=30).map(time=>({date,time})));
+const isTimeIncomplete = (row,dates) => dates.some(date=>{
+  const count=row.available_times_by_sample_date?.[date];
+  return count==null || count>(row.recorded_start_times?.[date]?.length||0);
+});
 const plate = '<svg viewBox="0 0 180 110" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#f0bb8e" stroke-width="1.6"><ellipse cx="90" cy="57" rx="53" ry="42"/><ellipse cx="90" cy="57" rx="37" ry="30"/><path d="M20 21v21q0 8 7 8t7-8V21m-7 0v68M153 21v67m0-67q-12 14-12 29h12M70 65q19-34 42-29-4 34-42 29Zm4-2q14-14 36-24m-18 3-3 12m13-7 6 4M63 75q15 2 25-12"/><path d="M96 71c4-4 8-3 10 1-2 4-6 5-10-1Zm-20-29c0-4 3-6 7-6 2 5-1 8-7 6Z"/></g></svg>';
 $('hero-art').innerHTML=plate;
 const el=(tag,cls,txt)=>{
@@ -123,7 +133,7 @@ function socialGallery(row){
   holder.append(frameBox);if(posts.some(p=>p.restaurant_account))holder.append(note);set(current);
   return wrap;
 }
-function card(row,dates){
+function card(row,dates,matches){
   const a=el('article','card');a.id=row.id;
   const body=el('div','card-content'), meta=el('div','starline'), score=el('span','rating','★'.repeat(row.stars)+' '+row.stars+' '+(row.stars===1?'star':'stars'));
   score.setAttribute('aria-label',row.stars+' Michelin '+(row.stars===1?'star':'stars'));
@@ -132,6 +142,12 @@ function card(row,dates){
   const addr=el('p','address',[row.street,row.location_note||row.city].filter(Boolean).join(' · '));
   const ex=el('div','evidence');ex.dataset.state=strength(row).status;
   ex.append(el('strong',null,headline(row)),el('p',null,row.booking_note));
+  if(matches.length){
+    const group=el('div','time-match');
+    group.append(el('strong',null,'Matching sampled times'));
+    for(const {date,time} of matches)group.append(el('p',null,sampleDate(date)+' · '+clock(time)+' ET'));
+    ex.prepend(group);
+  }
   const exDays=el('details'), list=el('ul');exDays.append(el('summary',null,'Sample dates'));
   for(const d of dates){
     const li=el('li'),v=row.available_times_by_sample_date?.[d];
@@ -180,14 +196,19 @@ function card(row,dates){
   return a;
 }
 async function setup(){
-  const response=await fetch('./restaurants.json');
+  const response=await fetch('./restaurants.json?v=2');
   if(!response.ok)throw new Error('Could not load restaurant details.');
   const data=await response.json();
   const records=data.restaurants;
   const allCities=[...new Set(records.map(r=>r.city))].sort(collator.compare);
   $('total').textContent=records.length;$('cities').textContent=allCities.length;
   for(const city of allCities)$('city').add(new Option(city,city));
-  const {dates,party_size}=data.reservation_sample;
+  const {dates,party_size,earliest_time,latest_time}=data.reservation_sample;
+  for(const date of dates)$('date').add(new Option(sampleDate(date),date));
+  for(let i=minutes(earliest_time);i<=minutes(latest_time);i+=30){
+    const t=String(Math.floor(i/60)).padStart(2,'0')+':'+String(i%60).padStart(2,'0');
+    $('time').add(new Option(clock(t),t));
+  }
   $('method-text').textContent='Snapshot checked '+day(data.checked_on)+', '+data.checked_on.slice(0,4)+'. We looked for dinner for '+party_size+' between 5 and 10 p.m. Eastern on '+dates.map(day).join(', ')+', '+dates[0].slice(0,4)+'. Results are not live inventory; use the booking link to check today.';
   const fromUrl=new URL(location.href).searchParams;
   for(const key of fields){
@@ -198,20 +219,32 @@ async function setup(){
   if(regions.some(b=>b.dataset.area===fromUrl.get('area')))state.area=fromUrl.get('area');
   function draw(){
     const q=norm(state.query.trim());
-    const show=records.filter(r=>(!q||norm([r.name,r.city,r.county,r.location_note||'',r.cuisine].join(' ')).includes(q))
+    const candidates=records.filter(r=>(!q||norm([r.name,r.city,r.county,r.location_note||'',r.cuisine].join(' ')).includes(q))
       && (!state.area||state.area.split(',').includes(r.county))&&(!state.city||state.city===r.city)
       && (!state.stars||+state.stars===r.stars)&&(!state.availability||state.availability===strength(r).status));
+    const checkedDates=state.date?[state.date]:dates;
+    const matched=new Map();
+    const show=candidates.filter(row=>{
+      if(state.time){
+        matched.set(row.id,matchTimes(row,checkedDates,state.time));
+        return matched.get(row.id).length>0;
+      }
+      return !state.date || row.available_times_by_sample_date?.[state.date]>0;
+    });
+    let unknown=0;
+    if(state.time)unknown=candidates.filter(row=>!matched.get(row.id).length&&isTimeIncomplete(row,checkedDates)).length;
+    else if(state.date)unknown=candidates.filter(row=>row.available_times_by_sample_date?.[state.date]==null).length;
     const groups=new Map();
     for(const row of show){if(!groups.has(row.city))groups.set(row.city,[]);groups.get(row.city).push(row);}
-    $('status').textContent=show.length+' '+(show.length===1?'restaurant':'restaurants')+' in '+groups.size+' '+(groups.size===1?'city':'cities');
+    $('status').textContent=show.length+' '+(show.length===1?'restaurant':'restaurants')+' in '+groups.size+' '+(groups.size===1?'city':'cities')+(unknown?' · '+unknown+' without enough sample data':'');
     const fragment=document.createDocumentFragment();
-    if(!show.length){fragment.append(el('p','empty','No restaurants match these filters. Try clearing a filter or picking another city.'));}
+    if(!show.length){fragment.append(el('p','empty',state.time||state.date?'No matching times in the snapshot. This doesn’t mean restaurants are sold out. Try widening your search or check with the restaurant.':'No restaurants match these filters. Try clearing a filter or picking another city.'));}
     for(const city of [...groups.keys()].sort(collator.compare)){
       const rs=groups.get(city);
       rs.sort(state.sort==='name'?(a,b)=>collator.compare(a.name,b.name):state.sort==='availability'?compareAvailability:(a,b)=>b.stars-a.stars||compareAvailability(a,b));
       const section=el('section','city-group'), head=el('div','spread city-head'), grid=el('div','grid');
       head.append(el('h2',null,city),el('p',null,rs[0].county+' County · '+rs.length));
-      for(const row of rs)grid.append(card(row,dates));
+      for(const row of rs)grid.append(card(row,checkedDates,matched.get(row.id)||[]));
       section.append(head,grid);fragment.append(section);
     }
     $('directory').replaceChildren(fragment);

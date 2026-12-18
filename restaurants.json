@@ -21,7 +21,8 @@
     "earliest_time": "17:00",
     "latest_time": "22:00",
     "count_note": "0 = no matching standard dinner start time returned in the specific check; null = unknown, closed, unreleased, or starred experience not isolated. See booking_evidence and booking_note. These are not guaranteed current inventory.",
-    "ranking_rule": "County and stars first. Within tier, comparable open sample dates first, then returned times; where the evidence differs, provisional order uses direct observations and booking constraints."
+    "ranking_rule": "County and stars first. Within tier, comparable open sample dates first, then returned times; where the evidence differs, provisional order uses direct observations and booking constraints.",
+    "recorded_start_times_note": "Exact times retained in the Dec. 17 research notes only; lists may be incomplete or absent. Dates and times are Eastern."
   },
   "counties": [
     {
@@ -643,7 +644,13 @@
           "caption": "Kadence’s restaurant post",
           "restaurant_account": true
         }
-      ]
+      ],
+      "recorded_start_times": {
+        "2027-01-09": [
+          "17:00",
+          "20:00"
+        ]
+      }
     },
     {
       "id": "soseki",
@@ -678,7 +685,13 @@
           "restaurant_account": true
         }
       ],
-      "instagram_profile": "https://www.instagram.com/sosekifl/"
+      "instagram_profile": "https://www.instagram.com/sosekifl/",
+      "recorded_start_times": {
+        "2027-01-09": [
+          "17:30",
+          "20:30"
+        ]
+      }
     },
     {
       "id": "camille",
@@ -726,7 +739,12 @@
           "caption": "A summer drink at Camille",
           "restaurant_account": true
         }
-      ]
+      ],
+      "recorded_start_times": {
+        "2027-01-09": [
+          "20:30"
+        ]
+      }
     },
     {
       "id": "victoria-alberts",
@@ -800,7 +818,13 @@
       "booking_info_url": "https://www.roccatampa.com/reservations",
       "yelp_search_url": "https://www.yelp.com/search?find_desc=Rocca+323+W.+Palm+Ave.&find_loc=Tampa%2C+FL",
       "instagram_profile": "https://www.instagram.com/roccatampa/",
-      "instagram_posts": []
+      "instagram_posts": [],
+      "recorded_start_times": {
+        "2027-01-16": [
+          "21:45",
+          "22:00"
+        ]
+      }
     },
     {
       "id": "ebbe",
@@ -844,7 +868,15 @@
         }
       ],
       "booking_info_url": "https://www.chefebbe.com/reservation",
-      "yelp_search_url": "https://www.yelp.com/search?find_desc=Ebbe+1202+N.+Franklin+St.&find_loc=Tampa%2C+FL"
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Ebbe+1202+N.+Franklin+St.&find_loc=Tampa%2C+FL",
+      "recorded_start_times": {
+        "2027-01-09": [
+          "19:00"
+        ],
+        "2027-01-16": [
+          "19:00"
+        ]
+      }
     },
     {
       "id": "kosen",
