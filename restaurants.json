@@ -1,0 +1,1004 @@
+{
+  "schema_version": 1,
+  "guide_year": 2026,
+  "checked_on": "2026-12-17",
+  "state": "FL",
+  "sources": {
+    "current_starred_roster": "https://guide.michelin.com/us/en/florida/restaurants/all-starred",
+    "award_day_roster": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-florida-for-2026-and-the-year-s-key-trends-copy1",
+    "florida_counties": "https://edr.state.fl.us/content/area-profiles/county/index.cfm",
+    "media_note": "Photo sources and licenses are listed per image. Other venue images are linked, not copied."
+  },
+  "reservation_sample": {
+    "party_size": 2,
+    "local_timezone": "America/New_York",
+    "dates": [
+      "2027-01-06",
+      "2027-01-09",
+      "2027-01-13",
+      "2027-01-16"
+    ],
+    "earliest_time": "17:00",
+    "latest_time": "22:00",
+    "count_note": "0 = no matching standard dinner start time returned in the specific check; null = unknown, closed, unreleased, or starred experience not isolated. See booking_evidence and booking_note. These are not guaranteed current inventory.",
+    "ranking_rule": "County and stars first. Within tier, comparable open sample dates first, then returned times; where the evidence differs, provisional order uses direct observations and booking constraints."
+  },
+  "counties": [
+    {
+      "name": "Broward",
+      "starred_count": 1,
+      "three_star_count": 0,
+      "two_star_count": 0,
+      "one_star_count": 1
+    },
+    {
+      "name": "Hillsborough",
+      "starred_count": 4,
+      "three_star_count": 0,
+      "two_star_count": 0,
+      "one_star_count": 4
+    },
+    {
+      "name": "Miami-Dade",
+      "starred_count": 13,
+      "three_star_count": 0,
+      "two_star_count": 1,
+      "one_star_count": 12
+    },
+    {
+      "name": "Orange",
+      "starred_count": 6,
+      "three_star_count": 0,
+      "two_star_count": 1,
+      "one_star_count": 5
+    },
+    {
+      "name": "Palm Beach",
+      "starred_count": 1,
+      "three_star_count": 0,
+      "two_star_count": 0,
+      "one_star_count": 1
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "latelier-de-joel-robuchon-miami",
+      "name": "L’Atelier de Joël Robuchon Miami",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "151 NE 41st St",
+      "postal_code": "33137",
+      "stars": 2,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "Resy",
+      "booking_url": "https://resy.com/cities/miami-fl/venues/latelier-de-joel-robuchon",
+      "booking_evidence": "sample",
+      "booking_note": "Good first try for two stars. No sampled time Jan 16.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 15,
+        "2027-01-09": 19,
+        "2027-01-13": 15,
+        "2027-01-16": 0
+      },
+      "cuisine": "French",
+      "phone": "+13054029070",
+      "phone_source": "https://www.miamidesigndistrict.com/listing/latelier-de-joal-robuchon/",
+      "gallery_url": "https://latelier-miami.com/about/",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=L%E2%80%99Atelier+de+Jo%C3%ABl+Robuchon+Miami+151+NE+41st+St&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CeT4TViLIts/",
+          "caption": "L’Atelier de Joël Robuchon Miami on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "le-jardinier-miami",
+      "name": "Le Jardinier Miami",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "151 NE 41st St, Ste. 135",
+      "postal_code": "33137",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "OpenTable / Resy",
+      "booking_url": "https://www.lejardinier-miami.com/",
+      "booking_evidence": "sample",
+      "booking_note": "The widest range in this county’s one-star sample.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 15,
+        "2027-01-09": 17,
+        "2027-01-13": 15,
+        "2027-01-16": 17
+      },
+      "cuisine": "Contemporary French",
+      "phone": "+13054029060",
+      "phone_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/le-jardinier-miami",
+      "gallery_url": "https://www.lejardinier-miami.com/",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Le+Jardinier+Miami+151+NE+41st+St%2C+Ste.+135&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/Cd_bTmsPCyN/",
+          "caption": "Le Jardinier on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "stubborn-seed",
+      "name": "Stubborn Seed",
+      "county": "Miami-Dade",
+      "city": "Miami Beach",
+      "street": "101 Washington Ave.",
+      "postal_code": "33139",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 2,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/stubborn-seed-miami-beach",
+      "booking_evidence": "sample",
+      "booking_note": "Tasting-menu dinner; sample matched the Miami Beach location.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 16,
+        "2027-01-09": 15,
+        "2027-01-13": 16,
+        "2027-01-16": 15
+      },
+      "cuisine": "Contemporary tasting menu",
+      "phone": "+17863225211",
+      "phone_source": "https://www.stubbornseed.com/miami",
+      "gallery_url": "https://www.stubbornseed.com/gallery",
+      "photos": [],
+      "booking_info_url": "https://www.stubbornseed.com/reservations",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Stubborn+Seed+101+Washington+Ave.&find_loc=Miami+Beach%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CRrccktjBbt/",
+          "caption": "Stubborn Seed on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "los-felix",
+      "name": "Los Félix",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "3413 Main Hwy.",
+      "postal_code": "33133",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 3,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/los-felix-miami",
+      "booking_evidence": "sample",
+      "booking_note": "A less formal option; weekend brunch is another way in.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 3,
+        "2027-01-09": 19,
+        "2027-01-13": 17,
+        "2027-01-16": 19
+      },
+      "cuisine": "Mexican",
+      "phone": "+17863911598",
+      "phone_source": "https://www.losfelixmiami.com/reservations",
+      "gallery_url": "https://www.losfelixmiami.com/pagesf",
+      "photos": [],
+      "booking_info_url": "https://www.losfelixmiami.com/reservations",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Los+F%C3%A9lix+3413+Main+Hwy.&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/Cd_376jrRTp/",
+          "caption": "Los Félix on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "the-surf-club-restaurant",
+      "name": "The Surf Club Restaurant",
+      "county": "Miami-Dade",
+      "city": "Surfside",
+      "street": "9011 Collins Ave.",
+      "postal_code": "33154",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 4,
+      "booking_provider": "Resy",
+      "booking_url": "https://resy.com/cities/surfside-fl/venues/the-surf-club-restaurant",
+      "booking_evidence": "sample",
+      "booking_note": "The restaurant serves dinner seven nights a week.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 12,
+        "2027-01-09": 12,
+        "2027-01-13": 15,
+        "2027-01-16": 12
+      },
+      "cuisine": "Classic American",
+      "phone": "+13057689440",
+      "phone_source": "https://www.fourseasons.com/surfside/dining/restaurants/surf-club-restaurant/",
+      "gallery_url": "https://www.fourseasons.com/surfside/dining/restaurants/surf-club-restaurant/",
+      "photos": [],
+      "booking_info_url": "https://www.surfclubrestaurant.com/make-a-reservation",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=The+Surf+Club+Restaurant+9011+Collins+Ave.&find_loc=Surfside%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CeYnJ1cKN22/",
+          "caption": "The Surf Club Restaurant on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "elcielo-miami",
+      "name": "Elcielo Miami",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "31 SE 5th St.",
+      "postal_code": "33131",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 5,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/elcielo-reservations-miami",
+      "booking_evidence": "sample",
+      "booking_note": "Fewer start times, but it showed options on every sampled date.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 4,
+        "2027-01-09": 4,
+        "2027-01-13": 4,
+        "2027-01-16": 3
+      },
+      "cuisine": "Colombian tasting menu",
+      "phone": "+17866949525",
+      "phone_source": "https://elcielo.com.co/contact/",
+      "gallery_url": "https://elcielo.com.co/miami/",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Elcielo+Miami+31+SE+5th+St.&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CeeQq9bLAOE/",
+          "caption": "Elcielo on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "cote-miami",
+      "name": "Cote Miami",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "3900 NE 2nd Ave.",
+      "postal_code": "33137",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 6,
+      "booking_provider": "Resy",
+      "booking_url": "https://resy.com/cities/miami-fl/venues/cote-mia",
+      "booking_evidence": "sample",
+      "booking_note": "Wednesdays gave more choice. The restaurant also accepts calls.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 8,
+        "2027-01-09": 3,
+        "2027-01-13": 11,
+        "2027-01-16": 0
+      },
+      "cuisine": "Korean steakhouse",
+      "phone": "+13054344668",
+      "phone_source": "https://www.cotekoreansteakhouse.com/locations/cotemiami",
+      "gallery_url": "https://www.cotekoreansteakhouse.com/locations/cotemiami",
+      "photos": [
+        {
+          "src": "photos/-cote-steakhouse-design-district-miami-florida.jpg",
+          "alt": "Cote exterior in Miami’s Design District",
+          "credit": "Sharon Hahn Darlin",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%EA%BD%83_%28Cote%29_steakhouse%2C_Design_District%2C_Miami%2C_Florida.jpg"
+        }
+      ],
+      "booking_info_url": "https://www.cotekoreansteakhouse.com/locations/cotemiami",
+      "yelp_url": "https://www.yelp.com/biz/cote-miami-miami-2",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CbxlKGHLuxl/",
+          "caption": "COTE Miami on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "boia-de",
+      "name": "Boia De",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "5205 NE 2nd Ave.",
+      "postal_code": "33137",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 7,
+      "booking_provider": "Resy",
+      "booking_url": "https://resy.com/cities/miami-fl/venues/boia-de",
+      "booking_evidence": "sample",
+      "booking_note": "Small room; openings on both Wednesdays, none on the two Saturdays. It saves some seats for walk-ins and recommends Resy Notify.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 1,
+        "2027-01-09": 0,
+        "2027-01-13": 5,
+        "2027-01-16": 0
+      },
+      "cuisine": "Contemporary Italian",
+      "phone": "+17862096310",
+      "phone_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/boia-de",
+      "gallery_url": "https://www.boiaderestaurant.com/",
+      "photos": [],
+      "booking_info_url": "https://www.boiaderestaurant.com/faq/",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Boia+De+5205+NE+2nd+Ave.&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CcoPXUHLpWr/",
+          "caption": "Boia De on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "ariete",
+      "name": "Ariete",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "3540 Main Hwy.",
+      "postal_code": "33133",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 8,
+      "booking_provider": "SevenRooms",
+      "booking_url": "https://www.sevenrooms.com/explore/ariete/reservations/create/search/",
+      "booking_evidence": "supplement",
+      "booking_note": "Its own calendar showed several Dec 17 dining-room times for two, including 7:00 p.m.; not a comparable January check.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Contemporary American",
+      "phone": "+13053637993",
+      "phone_source": "https://arietecoconutgrove.com/",
+      "gallery_url": "https://arietecoconutgrove.com/",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Ariete+3540+Main+Hwy.&find_loc=Miami%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CeBzBOBrJM7/",
+          "caption": "Ariete on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "hiden",
+      "name": "Hiden",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "313 NW 25th St.",
+      "postal_code": "33127",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 9,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/hiden/",
+      "booking_evidence": "partial",
+      "booking_note": "Eight-seat counter. Jan 9 sold out on Tock, but Dec 17 showed 6:00 and 9:00 p.m. for two.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": 0,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Japanese omakase",
+      "phone": null,
+      "phone_source": null,
+      "gallery_url": "https://hidenmiami.com/hiden/",
+      "photos": [
+        {
+          "src": "photos/2026-0120-hiden-fish-presentation-seijun-okano.jpg",
+          "alt": "Fish presentation at Hiden",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0120_Hiden_fish_presentation_Seijun_Okano.jpeg"
+        },
+        {
+          "src": "photos/2026-0120-hiden-bar.jpg",
+          "alt": "Hiden counter",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0120_Hiden_bar.jpg"
+        },
+        {
+          "src": "photos/2026-0120-hiden-door.jpg",
+          "alt": "Hiden entrance",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0120_Hiden_door.jpeg"
+        }
+      ],
+      "yelp_url": "https://www.yelp.com/biz/hiden-miami",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CbF9j2bJCf9/",
+          "caption": "Hiden on Instagram",
+          "restaurant_account": false
+        }
+      ]
+    },
+    {
+      "id": "shingo",
+      "name": "Shingo",
+      "county": "Miami-Dade",
+      "city": "Coral Gables",
+      "street": "112 Alhambra Cir.",
+      "postal_code": "33134",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 10,
+      "booking_provider": "SevenRooms",
+      "booking_url": "https://www.sevenrooms.com/explore/shingo/reservations/create/search/",
+      "booking_evidence": "policy_only",
+      "booking_note": "14-seat omakase. January inventory not independently verified.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Sushi omakase",
+      "phone": "+13052042089",
+      "phone_source": "https://localcoralgables.com/business/shingo/",
+      "gallery_url": "https://www.shingomiami.com/",
+      "photos": [
+        {
+          "src": "photos/2026-0117-shingo-interior.jpg",
+          "alt": "Shingo’s dining room",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0117_Shingo_interior.jpeg"
+        },
+        {
+          "src": "photos/2026-0117-shingo-akikuni.jpg",
+          "alt": "Chef Shingo Akikuni",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0117_Shingo_Akikuni.jpeg"
+        },
+        {
+          "src": "photos/2026-0117-shingo-exterior.jpg",
+          "alt": "Shingo exterior",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0117_Shingo_exterior.jpeg"
+        }
+      ],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Shingo+112+Alhambra+Cir.&find_loc=Coral+Gables%2C+FL"
+    },
+    {
+      "id": "ogawa",
+      "name": "Ogawa",
+      "county": "Miami-Dade",
+      "city": "Miami",
+      "street": "7223 NW 2nd Ave.",
+      "postal_code": "33150",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 11,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://ogawamiami.com/reserve/",
+      "booking_evidence": "no_match",
+      "booking_note": "No times returned on the four dates. Restaurant switched from Tock in December to OpenTable for January 2027.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 0,
+        "2027-01-09": 0,
+        "2027-01-13": 0,
+        "2027-01-16": 0
+      },
+      "cuisine": "Japanese omakase",
+      "phone": "+17869053949",
+      "phone_source": "https://www.visitfloridamedia.com/releases/post/ogawa-an-omakase-restaurant-in-miami-is-the-highest-rated-fine-dining-restaurant-in-the-country/",
+      "gallery_url": "https://ogawamiami.com/",
+      "photos": [
+        {
+          "src": "photos/2026-0116-ogawa-squid-caviar.jpg",
+          "alt": "Squid and caviar at Ogawa",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-0116_Ogawa_squid_caviar.jpeg"
+        }
+      ],
+      "yelp_url": "https://www.yelp.com/biz/ogawa-miami-miami-2"
+    },
+    {
+      "id": "mutra",
+      "name": "Mutra",
+      "county": "Miami-Dade",
+      "city": "North Miami",
+      "street": "2188 NE 123rd St.",
+      "postal_code": "33181",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 12,
+      "booking_provider": "Resy",
+      "booking_url": "https://mutramiami.com/pages/faq",
+      "booking_evidence": "restricted",
+      "booking_note": "Closed Fridays and Saturdays. No openings on the sampled Wednesdays; the source returned Feb 1 as an alternative, starting at 8:45 p.m.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 0,
+        "2027-01-09": null,
+        "2027-01-13": 0,
+        "2027-01-16": null
+      },
+      "cuisine": "Middle Eastern",
+      "phone": "+17868338666",
+      "phone_source": "https://mutramiami.com/pages/hours-info",
+      "gallery_url": "https://mutramiami.com/pages/about",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Mutra+2188+NE+123rd+St.&find_loc=North+Miami%2C+FL"
+    },
+    {
+      "id": "sorekara",
+      "name": "Sorekara",
+      "county": "Orange",
+      "city": "Orlando",
+      "street": "4979 New Broad St.",
+      "postal_code": "32814",
+      "stars": 2,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "Direct inquiry",
+      "booking_url": "https://sorekarafl.com/reserve",
+      "booking_evidence": "policy_only",
+      "booking_note": "Official site takes reservation inquiries for Thursday–Saturday; Tock was not accepting bookings. No dinner inventory verified.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Japanese tasting menu",
+      "phone": null,
+      "phone_source": null,
+      "gallery_url": "https://www.makedesignstudios.com/projects/sorekara",
+      "photos": [],
+      "yelp_url": "https://www.yelp.com/biz/sorekara-orlando",
+      "instagram_profile": "https://www.instagram.com/sorekarafl/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/C9gV25Os1Wz/",
+          "caption": "Sorekara’s restaurant post",
+          "restaurant_account": true
+        }
+      ]
+    },
+    {
+      "id": "omo-by-jont",
+      "name": "Ômo by Jônt",
+      "county": "Orange",
+      "city": "Winter Park",
+      "street": "115 E. Lyman Ave.",
+      "postal_code": "32789",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/omo-by-jont-winter-park",
+      "booking_evidence": "sample",
+      "booking_note": "The most flexible Orange County listing in this sample. Select the tasting experience to confirm its seating.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 19,
+        "2027-01-09": 19,
+        "2027-01-13": 19,
+        "2027-01-16": 19
+      },
+      "cuisine": "Japanese-influenced tasting menu",
+      "phone": "+13219725225",
+      "phone_source": "https://www.omobyjont.com/information/",
+      "gallery_url": "https://www.omobyjont.com/gallery/gallery/",
+      "photos": [],
+      "booking_info_url": "https://www.omobyjont.com/reservations/",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=%C3%94mo+by+J%C3%B4nt+115+E.+Lyman+Ave.&find_loc=Winter+Park%2C+FL",
+      "instagram_profile": "https://www.instagram.com/omobyjont/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/DMwIvLuOzx5/",
+          "caption": "A preview from Ômo by Jônt",
+          "restaurant_account": true
+        }
+      ]
+    },
+    {
+      "id": "kadence",
+      "name": "Kadence",
+      "county": "Orange",
+      "city": "Orlando",
+      "street": "1809 Winter Park Rd.",
+      "postal_code": "32803",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 2,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/kadence",
+      "booking_evidence": "partial",
+      "booking_note": "Jan 9: sushi omakase at 5:00 and 8:00 p.m. The sushi cake pickup was not counted.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": 2,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Sushi omakase",
+      "phone": null,
+      "phone_source": null,
+      "gallery_url": "https://kadenceorlando.com/aboutus",
+      "photos": [],
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Kadence+1809+Winter+Park+Rd.&find_loc=Orlando%2C+FL",
+      "instagram_profile": "https://www.instagram.com/kadenceorlando/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/CfUmveePgd3/",
+          "caption": "Kadence’s restaurant post",
+          "restaurant_account": true
+        }
+      ]
+    },
+    {
+      "id": "soseki",
+      "name": "Soseki",
+      "county": "Orange",
+      "city": "Winter Park",
+      "street": "955 W. Fairbanks Ave.",
+      "postal_code": "32789",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 3,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/soseki/",
+      "booking_evidence": "partial",
+      "booking_note": "Jan 9: omakase at 5:30 and 8:30 p.m. Ten-seat counter; the takeout offering was not counted.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": 2,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Omakase",
+      "phone": "+14076193952",
+      "phone_source": "https://www.sosekifl.com/",
+      "gallery_url": "https://www.sosekifl.com/omakase",
+      "photos": [],
+      "booking_info_url": "https://www.sosekifl.com/omakase",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Soseki+955+W.+Fairbanks+Ave.&find_loc=Winter+Park%2C+FL",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/DMLqMKwxXYI/",
+          "caption": "Soseki’s restaurant post",
+          "restaurant_account": true
+        }
+      ],
+      "instagram_profile": "https://www.instagram.com/sosekifl/"
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "county": "Orange",
+      "city": "Orlando",
+      "street": "4962 New Broad St.",
+      "postal_code": "32814",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 4,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/camille",
+      "booking_evidence": "partial",
+      "booking_note": "Jan 9: Signature Chef’s Counter at 8:30 p.m.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": 1,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Vietnamese tasting menu",
+      "phone": "+13219721822",
+      "phone_source": "https://www.camilleorlando.com/visit",
+      "gallery_url": "https://www.camilleorlando.com/gallery",
+      "photos": [
+        {
+          "src": "photos/camille-orlando.jpg",
+          "alt": "Camille’s storefront in Baldwin Park, Orlando",
+          "credit": "Dclemens1971",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Camille_Orlando.jpg"
+        }
+      ],
+      "yelp_url": "https://www.yelp.com/biz/camille-orlando",
+      "instagram_profile": "https://www.instagram.com/camille.orl/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/DcyfPHTu6cU/",
+          "caption": "Camille’s cơm rượu dessert",
+          "restaurant_account": true
+        },
+        {
+          "url": "https://www.instagram.com/p/Dcgu_COGkjV/",
+          "caption": "A summer drink at Camille",
+          "restaurant_account": true
+        }
+      ]
+    },
+    {
+      "id": "victoria-alberts",
+      "name": "Victoria & Albert’s",
+      "county": "Orange",
+      "city": "Bay Lake",
+      "street": "4401 Floridian Way",
+      "postal_code": "32830",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 5,
+      "booking_provider": "Disney",
+      "booking_url": "https://disneyworld.disney.go.com/dining/grand-floridian-resort-and-spa/victoria-and-alberts-overview/",
+      "booking_evidence": "policy_only",
+      "booking_note": "Check the main dining room through Disney; Chef’s Table is phone-only. Disney’s usual advance window is 60 days. No dinner inventory verified.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "location_note": "Disney’s Grand Floridian",
+      "cuisine": "Contemporary tasting menu",
+      "phone": "+14079393862",
+      "phone_source": "https://disneyworld.disney.go.com/dining/grand-floridian-resort-and-spa/victoria-and-alberts-overview/",
+      "gallery_url": "https://disneyparksblog.com/wdw/disney-eats-disney-receives-first-michelin-star-for-victoria-alberts/",
+      "photos": [
+        {
+          "src": "photos/victoria-albert-s-restaurant-grand-floridian-mirror.jpg",
+          "alt": "Archival detail of Victoria & Albert’s dining room decor (2017)",
+          "credit": "Haydn Blackey",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert%27s_Restaurant_Grand_Floridian_mirror.jpg"
+        },
+        {
+          "src": "photos/victoria-albert-s-restaurant-grand-floridian-chandelier.jpg",
+          "alt": "Archival photo of the dining room chandelier (2017)",
+          "credit": "Haydn Blackey",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert%27s_Restaurant_Grand_Floridian_chandelier.jpg"
+        }
+      ],
+      "call_note": "Disney dining and Chef’s Table inquiries.",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Victoria+%26+Albert%E2%80%99s+4401+Floridian+Way&find_loc=Bay+Lake%2C+FL"
+    },
+    {
+      "id": "rocca",
+      "name": "Rocca",
+      "county": "Hillsborough",
+      "city": "Tampa",
+      "street": "323 W. Palm Ave.",
+      "postal_code": "33602",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/rocca-tampa",
+      "booking_evidence": "sample",
+      "booking_note": "Seven nights a week; bookings open 45 days ahead. Both Saturdays had only late times.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 15,
+        "2027-01-09": 1,
+        "2027-01-13": 16,
+        "2027-01-16": 2
+      },
+      "cuisine": "Italian",
+      "phone": "+18139065445",
+      "phone_source": "https://www.roccatampa.com/contact",
+      "gallery_url": "https://www.roccatampa.com/about/",
+      "photos": [],
+      "booking_info_url": "https://www.roccatampa.com/reservations",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Rocca+323+W.+Palm+Ave.&find_loc=Tampa%2C+FL",
+      "instagram_profile": "https://www.instagram.com/roccatampa/",
+      "instagram_posts": []
+    },
+    {
+      "id": "ebbe",
+      "name": "Ebbe",
+      "county": "Hillsborough",
+      "city": "Tampa",
+      "street": "1202 N. Franklin St.",
+      "postal_code": "33602",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 2,
+      "booking_provider": "OpenTable / Resy",
+      "booking_url": "https://www.opentable.com/r/ebbe-tampa",
+      "booking_evidence": "sample",
+      "booking_note": "Better than Rocca in this sample for Saturday around 7 p.m. The restaurant describes its OpenTable bookings as prepaid.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 7,
+        "2027-01-09": 7,
+        "2027-01-13": 7,
+        "2027-01-16": 7
+      },
+      "cuisine": "Nordic tasting menu",
+      "phone": "+18132848276",
+      "phone_source": "https://www.chefebbe.com/contact",
+      "gallery_url": "https://chefebbe.com/ebbe",
+      "photos": [
+        {
+          "src": "photos/2024-1218-ebbe-venison.jpg",
+          "alt": "Venison dish at Ebbe",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-1218_Ebbe_venison.jpg"
+        },
+        {
+          "src": "photos/2024-1218-ebbe-vollmer.jpg",
+          "alt": "Chef at Ebbe",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-1218_Ebbe_Vollmer.jpg"
+        }
+      ],
+      "booking_info_url": "https://www.chefebbe.com/reservation",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Ebbe+1202+N.+Franklin+St.&find_loc=Tampa%2C+FL"
+    },
+    {
+      "id": "kosen",
+      "name": "Kōsen",
+      "county": "Hillsborough",
+      "city": "Tampa",
+      "street": "307 W. Palm Ave.",
+      "postal_code": "33602",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 3,
+      "booking_provider": "OpenTable",
+      "booking_url": "https://www.opentable.com/r/kosen-tampa",
+      "booking_evidence": "no_match",
+      "booking_note": "No returned times. Choose the omakase chef’s counter rather than assuming a cocktail-lounge seat is the same experience.",
+      "available_times_by_sample_date": {
+        "2027-01-06": 0,
+        "2027-01-09": 0,
+        "2027-01-13": 0,
+        "2027-01-16": 0
+      },
+      "cuisine": "Japanese omakase",
+      "phone": "+18139991720",
+      "phone_source": "https://guide.michelin.com/us/en/florida/tampa/restaurant/kosen",
+      "gallery_url": "https://www.kosentampa.com/home",
+      "photos": [],
+      "booking_info_url": "https://www.kosentampa.com/",
+      "yelp_url": "https://www.yelp.com/biz/k%C5%8Dsen-tampa-2",
+      "instagram_profile": "https://www.instagram.com/kosentampa/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/DPzrlKSDMrd/",
+          "caption": "Kōsen’s restaurant post",
+          "restaurant_account": true
+        },
+        {
+          "url": "https://www.instagram.com/p/CzCcOuXx5Ai/",
+          "caption": "A second post from Kōsen",
+          "restaurant_account": true
+        }
+      ]
+    },
+    {
+      "id": "koya",
+      "name": "Koya",
+      "county": "Hillsborough",
+      "city": "Tampa",
+      "street": "807 W. Platt St.",
+      "postal_code": "33606",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 4,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/koya/",
+      "booking_evidence": "restricted",
+      "booking_note": "Eight seats; usually Thu–Sat; following month opens on the 15th at 10 a.m. Tock showed no Jan 9 offering and had a separate Jan 14 special dinner.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": 0,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Japanese tasting menu",
+      "phone": "+18132847423",
+      "phone_source": "https://www.visittampabay.com/listings/koya/",
+      "gallery_url": "https://commons.wikimedia.org/wiki/Category:Koya_(restaurant)",
+      "photos": [
+        {
+          "src": "photos/2024-1219-koya-amuse.jpg",
+          "alt": "Amuse-bouche at Koya",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-1219_Koya_amuse.jpg"
+        },
+        {
+          "src": "photos/2024-1219-koya-kinoko-and-nori.jpg",
+          "alt": "Kinoko and nori at Koya",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-1219_Koya_kinoko_and_nori.jpg"
+        },
+        {
+          "src": "photos/2024-1219-koya-front.jpg",
+          "alt": "Koya exterior",
+          "credit": "Bobak Ha’Eri",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-1219_Koya_front.jpg"
+        }
+      ],
+      "booking_info_url": "https://www.koyatampa.com/",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Koya+807+W.+Platt+St.&find_loc=Tampa%2C+FL"
+    },
+    {
+      "id": "maass-chefs-counter",
+      "name": "Chef’s Counter at MAASS",
+      "county": "Broward",
+      "city": "Fort Lauderdale",
+      "street": "525 N. Fort Lauderdale Beach Blvd.",
+      "postal_code": "33304",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "OpenTable (Chef’s Counter experience)",
+      "booking_url": "https://www.maassftl.com/chefs-counter/",
+      "booking_evidence": "experience_unverified",
+      "booking_note": "The star applies to the 14-seat counter. General MAASS availability does not establish counter availability.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Contemporary tasting menu",
+      "phone": "+19542560000",
+      "phone_source": "https://www.fourseasons.com/fortlauderdale/dining/restaurants/maass/",
+      "gallery_url": "https://www.maassftl.com/chefs-counter/",
+      "photos": [],
+      "call_note": "Call MAASS and ask about the Chef’s Counter.",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Chef%E2%80%99s+Counter+at+MAASS+525+N.+Fort+Lauderdale+Beach+Blvd.&find_loc=Fort+Lauderdale%2C+FL"
+    },
+    {
+      "id": "emelina",
+      "name": "Emelina",
+      "county": "Palm Beach",
+      "city": "West Palm Beach",
+      "street": "424 Park Pl., Unit 101",
+      "postal_code": "33401",
+      "stars": 1,
+      "booking_rank_within_county_star_tier": 1,
+      "booking_provider": "Tock",
+      "booking_url": "https://www.exploretock.com/emelina-west-palm-beach/",
+      "booking_evidence": "not_released",
+      "booking_note": "Tock explicitly said Jan 9 had not opened. The restaurant says bookings release on the 1st at 9 a.m. Eastern; 16 seats, Wed–Sat.",
+      "available_times_by_sample_date": {
+        "2027-01-06": null,
+        "2027-01-09": null,
+        "2027-01-13": null,
+        "2027-01-16": null
+      },
+      "cuisine": "Cuban tasting menu",
+      "phone": "+15612475473",
+      "phone_source": "https://www.emelinawpb.com/contact",
+      "gallery_url": "https://www.emelinawpb.com/about-us",
+      "photos": [],
+      "booking_info_url": "https://www.emelinawpb.com/faq",
+      "yelp_search_url": "https://www.yelp.com/search?find_desc=Emelina+424+Park+Pl.%2C+Unit+101&find_loc=West+Palm+Beach%2C+FL",
+      "instagram_profile": "https://www.instagram.com/emelina_wpb/",
+      "instagram_posts": [
+        {
+          "url": "https://www.instagram.com/p/DY7xEW-jrVa/",
+          "caption": "Emelina’s Michelin announcement",
+          "restaurant_account": true
+        }
+      ]
+    }
+  ]
+}
